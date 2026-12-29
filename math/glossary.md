@@ -1,14 +1,15 @@
-# Atamalar
+# Glossary
 
-| Inglizcha | O'zbekcha |
+| English | Uzbek |
 |---|---|
 | Evaluate / Compute | Hisoblang |
 | Simplify | Soddalashtiring |
 | Integer solutions | Butun yechimlar |
 | Distinct real solutions | Turli haqiqiy yechimlar |
+| Root | Ildiz |
+| Inequality | Tengsizlik |
 | Derivative | Hosila |
 | Tangent line | Urinma |
 | Region enclosed by | ... bilan chegaralangan soha |
-| Solid obtained by rotating | Aylantirishdan hosil bo'lgan jism |
-| Initially at rest | Boshida tinch turgan |
-| Frictionless surface | Ishqalanishsiz sirt |
+| Solid of revolution | Aylanish jismi |
+| Inverse matrix | Teskari matritsa |
