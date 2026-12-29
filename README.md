@@ -7,7 +7,7 @@ My notes, tests and mistakes while learning math and physics.
 | [Math](math/) | Algebra, logarithms, trigonometry, limits, derivatives, integrals, complex numbers, matrices |
 | [Physics](physics/) | Mechanics, electricity, magnetism, waves and optics, thermal, modern |
 
-[Study log](log.md) · Algorithms live in my [LeetCode repo](https://github.com/Ismoiljonnn/LeetCode)
+[Study log](log.md) · Algorithms live in my [LeetCode](https://github.com/Ismoiljonnn/LeetCode) repo.
 
 ## Rules
 
