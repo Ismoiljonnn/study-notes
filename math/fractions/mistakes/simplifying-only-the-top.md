@@ -1,6 +1,6 @@
 # Simplifying only the top
 
-Question 7, second try
+Question 7, third try
 
 - Wrong: 3/6 = 1/6
 - Right: 3/6 = 1/2
