@@ -7,3 +7,7 @@ Algorithms live in my [LeetCode](https://github.com/Ismoiljonnn/LeetCode) repo.
 ## Topics
 
 Each topic is added on the day I study it.
+
+### Math
+
+- Adding and subtracting fractions: [questions](math/fractions/questions.md), [answers](math/fractions/answers.md), [mistakes](math/fractions/mistakes)
