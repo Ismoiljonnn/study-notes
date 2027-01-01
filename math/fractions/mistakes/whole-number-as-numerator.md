@@ -1,6 +1,6 @@
 # Using a whole number as a numerator
 
-Questions 13, 14
+Questions 13, 14, 21
 
 I added the whole number straight to the numerator.
 
