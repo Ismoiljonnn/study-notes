@@ -7,8 +7,8 @@
 | 1 | **3/4**<br>6/8 = 3/4<br>Divided top and bottom by 2. |  |  |  | **3/4** |
 | 2 | **3/5**<br>15/25 = 3/5<br>Divided top and bottom by 5. |  |  |  | **3/5** |
 | 3 | **3/4**<br>18/24 = 9/12 = 3/4<br>Divided top and bottom by 2, then by 3. |  |  |  | **3/4** |
-| 4 | **4/8**<br>3/8 + 1/8 = 4/8 = 1/2<br>Same bottom, so only the tops are added. |  |  |  | **1/2** |
-| 5 | **3/9**<br>7/9 - 4/9 = 3/9 = 1/3<br>Same bottom, so only the tops are subtracted. |  |  |  | **1/3** |
+| 4 | **4/8**<br>3/8 + 1/8 = 4/8<br>Same bottom, so only the tops are added. Did not simplify it to 1/2. |  |  |  | **1/2** |
+| 5 | **3/9**<br>7/9 - 4/9 = 3/9<br>Same bottom, so only the tops are subtracted. Did not simplify it to 1/3. |  |  |  | **1/3** |
 | 6 | **1/4**<br>1/2 + 3/8 = 4/16 = 2/8 = 1/4<br>Added the old tops, 1 + 3, without changing 1/2 first. Also took 16 when 8 was enough. | **7/8**<br>4/8 + 3/8 = 7/8<br>8 divides by 2, so only 1/2 had to change. |  |  | **7/8** |
 | 7 | **2/3**<br>5/6 - 1/3 = 4/6 = 2/3<br>Took 1 from 5, but 1/3 is 2 sixths, not 1. | **2/3**<br>Same mistake again. | **1/6**<br>3/6 = 1/6<br>Divided only the top by 3, not the bottom. | **1/2**<br>5/6 - 2/6 = 3/6 = 1/2<br>6 divides by 3, so only 1/3 had to change. Then divided top and bottom by 3. | **1/2** |
 | 8 | **1/6**<br>1/3 + 1/4 = 2/12 = 1/6<br>Found 12, but added the old tops, 1 + 1. | **7/12**<br>4/12 + 3/12 = 7/12<br>12 divides by both 3 and 4. |  |  | **7/12** |
