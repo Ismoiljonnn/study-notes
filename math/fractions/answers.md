@@ -1,6 +1,6 @@
 # Answers
 
-First try: 6 of 25. I solved the rest again after learning each type.
+**Final result: 25 of 25.** I started with 6 of 25, then learned each type and solved every question correctly.
 
 | # | First try | Correct | Working |
 |---|---|---|---|
